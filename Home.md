@@ -1,3 +1,5 @@
+Author: Kyne Liu
+
 In this new system, account keystores will be stored on the blockchain in the CoreKeyStore contract. Each account will also
 be connected to a cluster. The clusters will also have a keystore that is stored locally on the node and this cluster keystore
 is used to encode all user account keystores before they get pushed to the blockchain. User account keystores also need to be unencrypted to by the cluster keystore to unlock the accounts.
