@@ -1,4 +1,4 @@
-Author: [Kyne Liu](1)
+Author: [Kyne Liu][1]
 
 In this new system, account keystores will be stored on the blockchain in the CoreKeyStore contract. Each account will also
 be connected to a cluster. The clusters will also have a keystore that is stored locally on the node and this cluster keystore
@@ -23,4 +23,4 @@ TODO:
 - Need to deploy the CoreKeyStore contract in the genisus block
 - Need to deploy a default cluster in the genisus block
 
-[1][https://github.com/uilenyk]
+[1]: https://github.com/uilenyk
