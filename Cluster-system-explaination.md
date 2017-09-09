@@ -20,4 +20,4 @@ There is also another problem: how do we identify a node belonging to a cluster?
 
 #### How to make a transaction?
 What if Alice want to send a transaction to Bob? In ethereum way, Alice need first use her local keystore file (may have the risk of losing it if you lose your disk) to unlock her account, and then send the transaction. In our system, it's essentially the same way, but instead of directly using a local keystore, we ask for Alice to set a password in the first time. Whenever Alice want to unlock her account, she need to provide the correct password she set before, and then the correct password combining the keyjson she stored on the CoreKeyStore contract will return the keystore. Then Alice can do all the transaction stuff.
-![](https://github.com/StentorTechnology/stentor-blockchain/wiki/Cluster System.png)
+![](https://github.com/StentorTechnology/stentor-blockchain/wiki/Cluster-System.png)
